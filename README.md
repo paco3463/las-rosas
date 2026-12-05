@@ -47,6 +47,7 @@ Where submissions go is set in `assets/js/data.js` under `submissions`:
 - `llms.txt` is a short plain-text summary of the bar for AI assistants: what it is, where, hours, the music, how to book, and the pages.
 - `sitemap.xml` lists the four pages. Every page has a canonical link, and the home and play pages carry structured data (schema.org).
 - All of these use `https://lasrosasmiami.com/`. Change the domain in these files if the site launches somewhere else.
+- While the concept runs on GitHub Pages (https://paco3463.github.io/las-rosas/), each page's share image (`og:image`) points at the Pages copy so texted links show a picture. Point it back at `https://lasrosasmiami.com/assets/img/share.jpg` at launch. `.nojekyll` tells Pages to serve the files as they are.
 
 ## Photos and video
 
