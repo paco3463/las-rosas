@@ -4,7 +4,7 @@ A homepage concept for **Las Rosas**, the Allapattah dive bar and live-music roo
 
 The home page opens on a 3D rose built in Blender. As you scroll, the petals fly in from outside the frame and assemble into a rose that slowly spins. Behind it, the Las Rosas neon rose (traced from their logo) flickers on against a brick wall framed in red neon. Then the rose drops straight down out of frame, focus racks to the sign, and the homepage lands on top of it.
 
-Pages: **Home** (`index.html`), **Events** (`events.html`) and **Hours** (`hours.html`).
+Pages: **Home** (`index.html`), **Events** (`events.html`), **Play here** (`play.html`, the band and DJ submission form) and **Hours** (`hours.html`).
 
 ## How the scroll rose works
 
@@ -31,6 +31,22 @@ Everything the pages show (hours, events, address, booking email) lives in `asse
 - **Hours** are from an older Time Out listing (Wed–Sat, 6 PM–3 AM). **Confirm with the bar.** The "Open now" status runs on Miami time.
 - **Upcoming events are samples** (`sample: true`) that show the format. They sit on the calendar relative to today so the page never looks empty. Replace them with real nights (give each a `date: "YYYY-MM-DD"`).
 - **The archive** (`sample: false`) holds real past nights from Miami New Times and Miami & Beaches listings: the August 2025 reopening, the 1 Year Anniversary, Black Celebration, Halloween: Night of Covers and Roseblood Deathmatch III.
+
+## Play here: band submissions
+
+`play.html` is where bands, solo artists, DJs and promoters ask to play. The form asks for the act, genre, home city, a music link, a live video, the dates they want, their usual crowd, a bill they'd share and their contact details. Required fields are checked before it sends, and a hidden field catches spam bots.
+
+Where submissions go is set in `assets/js/data.js` under `submissions`:
+
+- **`endpoint` empty (how it ships):** the form opens the visitor's email app with a message to `email` (the booking address) already written, subject "Band submission: <act> (<genre>)". In case no email app opens, the page shows the same text with a copy button.
+- **`endpoint` set:** the form posts straight to a form service and shows "Sent." No email app needed. Any service that takes a normal form post works, for example Formspree (`https://formspree.io/f/<id>`), Basin, or a Google Apps Script web app that adds each submission to a Google Sheet. If the service fails, the form falls back to the email.
+
+## Search and AI crawlers
+
+- `robots.txt` lets every search engine in and names the AI search and assistant crawlers (ChatGPT, Claude, Perplexity, Google, Apple, Bing, DuckDuckGo, Meta) so it's clear they're welcome. Only the build folders (`blender/`, `tools/`) are kept out.
+- `llms.txt` is a short plain-text summary of the bar for AI assistants: what it is, where, hours, the music, how to book, and the pages.
+- `sitemap.xml` lists the four pages. Every page has a canonical link, and the home and play pages carry structured data (schema.org).
+- All of these use `https://lasrosasmiami.com/`. Change the domain in these files if the site launches somewhere else.
 
 ## Photos and video
 

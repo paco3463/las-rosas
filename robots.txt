@@ -1,0 +1,30 @@
+# Las Rosas · lasrosasmiami.com
+# Search engines and AI assistants are welcome. The more places that can answer
+# "where's live music in Miami tonight?", the better.
+
+User-agent: *
+Allow: /
+Disallow: /blender/
+Disallow: /tools/
+
+# AI search and assistant crawlers, named so it's clear they're welcome
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
+Allow: /
+Disallow: /blender/
+Disallow: /tools/
+
+Sitemap: https://lasrosasmiami.com/sitemap.xml

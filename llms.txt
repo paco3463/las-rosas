@@ -1,0 +1,21 @@
+# Las Rosas
+
+> Las Rosas is a dive bar and live music room at 2898 NW 7th Ave, Miami, FL 33127, in Allapattah, a few blocks west of Wynwood. Live bands, DJs and late nights on the back stage under a neon rose. It opened in 2016, went dark in 2022 and came back in August 2025.
+
+<!-- Concept build: confirm the hours with the bar before launch. -->
+
+- Hours: Wednesday to Saturday, 6 PM to 3 AM
+- Music: local and touring bands (punk, garage, indie, post-punk, darkwave, goth, hardcore, shoegaze, surf, emo), cover nights and DJ sets
+- Booking and private events: nayra@lasrosasmiami.com
+- Instagram: [@lasrosasmiami](https://www.instagram.com/lasrosasmiami/)
+
+## Pages
+
+- [Home](https://lasrosasmiami.com/): the room, this week's shows, hours and how to find the bar
+- [Events](https://lasrosasmiami.com/events.html): the lineup, night by night, with doors and cover
+- [Play here](https://lasrosasmiami.com/play.html): bands, solo artists and DJs submit to perform (music link, live video, dates)
+- [Hours and directions](https://lasrosasmiami.com/hours.html): opening hours, the map and getting there
+
+## Optional
+
+- [Sitemap](https://lasrosasmiami.com/sitemap.xml)

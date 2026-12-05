@@ -11,6 +11,11 @@ window.LR = {
   neighborhood: "Allapattah, Miami",
   instagram: "lasrosasmiami",
   booking: "nayra@lasrosasmiami.com",
+
+  // The band form on play.html. Leave endpoint empty and the form opens the visitor's email app,
+  // addressed to email, with everything filled in. Paste a form service URL (Formspree, Basin,
+  // a Google Apps Script web app…) into endpoint and submissions post straight there instead.
+  submissions: { endpoint: "", email: "nayra@lasrosasmiami.com" },
   maps: "https://www.google.com/maps/search/?api=1&query=Las+Rosas+2898+NW+7th+Ave+Miami+FL+33127",
   timezone: "America/New_York",
 
