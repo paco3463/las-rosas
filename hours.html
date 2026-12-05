@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hours &amp; Directions · Las Rosas Miami</title>
+  <meta name="description" content="Las Rosas hours and directions: 2898 NW 7th Ave, Miami, FL 33127, in Allapattah.">
+  <meta name="theme-color" content="#070203">
+  <meta property="og:title" content="Hours · Las Rosas Miami">
+  <meta property="og:image" content="assets/img/share.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Las Rosas home">
+      <img src="assets/img/rose-neon.svg" alt="" width="38" height="38">
+      <span>Las Rosas</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="hours.html" aria-current="page">Hours</a>
+      <a href="https://www.instagram.com/lasrosasmiami/" target="_blank" rel="noopener">Instagram</a>
+      <span class="open-pill" data-open-status><i></i><span data-open-text>Hours</span></span>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="hours.html" aria-current="page">Hours</a>
+    <div class="mm-foot">
+      <span class="open-pill" data-open-status><i></i><span data-open-text>Hours</span></span>
+      <span class="kicker">2898 NW 7th Ave · Allapattah</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-head scanlines">
+      <div class="page-head__bg" aria-hidden="true">
+        <video data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/neon-spot.webp">
+          <source src="assets/media/neon-loop.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wrap">
+        <span class="kicker"><b>●</b> Hours &amp; directions</span>
+        <h1 class="neon-text flicker">Hours</h1>
+        <div class="status-big" data-open-status><i></i><span data-open-text>Hours</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(40px,6vw,80px)">
+      <div class="wrap visit__grid">
+        <div class="reveal">
+          <span class="kicker"><b>●</b> When</span>
+          <h2 class="display" style="margin:16px 0 30px">Late.<br><span class="red">Every week.</span></h2>
+          <div class="board" data-hours-board></div>
+          <p class="kicker" style="margin-top:18px;line-height:1.7">Show nights can run on their own doors and times. Check the <a href="events.html">events page</a>.</p>
+        </div>
+        <div class="reveal">
+          <span class="kicker"><b>●</b> Where</span>
+          <p class="addr" style="margin-top:16px">2898 NW 7th Ave<br><span class="red">Miami, FL 33127</span></p>
+          <p class="lede">Allapattah, a few blocks west of Wynwood.</p>
+          <div class="map-frame">
+            <iframe title="Map to Las Rosas, 2898 NW 7th Ave, Miami" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=2898+NW+7th+Ave,+Miami,+FL+33127&amp;z=16&amp;output=embed"></iframe>
+            <img class="pin" src="assets/img/rose-neon.svg" alt="">
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--solid" href="https://www.google.com/maps/search/?api=1&amp;query=Las+Rosas+2898+NW+7th+Ave+Miami+FL+33127" target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn" href="https://maps.apple.com/?q=Las+Rosas&amp;address=2898+NW+7th+Ave,+Miami,+FL+33127" target="_blank" rel="noopener">Apple Maps</a>
+          </div>
+          <ul class="contact-list">
+            <li><span>Booking &amp; private events</span><a href="mailto:nayra@lasrosasmiami.com">nayra@lasrosasmiami.com</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/lasrosasmiami/" target="_blank" rel="noopener">@lasrosasmiami</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section torn" style="background:var(--ink-2);padding:clamp(60px,9vw,120px) 0">
+      <div class="wrap">
+        <div class="section-head reveal" style="margin-bottom:0">
+          <div>
+            <span class="kicker"><b>●</b> Tonight and next</span>
+            <h2 class="display">What's<br><span class="neon-text">on</span></h2>
+          </div>
+          <a class="btn btn--solid" href="events.html">See the calendar</a>
+        </div>
+        <div class="stubs stubs--grid reveal" style="margin-top:40px" data-events="upcoming" data-limit="2"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot__big">
+        <img src="assets/img/rose-neon.svg" alt="" class="flicker">
+        <p>Las Rosas</p>
+      </div>
+      <div class="foot__cols">
+        <div><h4>Find us</h4>2898 NW 7th Ave<br>Miami, FL 33127<br>Allapattah</div>
+        <div><h4>Hours</h4>Wed – Sat<br>6 PM – 3 AM</div>
+        <div><h4>Go</h4><a href="index.html">Home</a><br><a href="events.html">Events</a><br><a href="https://www.instagram.com/lasrosasmiami/" target="_blank" rel="noopener">Instagram</a></div>
+        <div><h4>Booking</h4><a href="mailto:nayra@lasrosasmiami.com">nayra@lasrosasmiami.com</a></div>
+      </div>
+      <div class="foot__legal">
+        <span>© <span data-year>2026</span> Las Rosas Miami</span>
+        <span>Concept · sample lineup</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

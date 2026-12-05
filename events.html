@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Events · Las Rosas Miami</title>
+  <meta name="description" content="Live bands, DJ nights and specials at Las Rosas, 2898 NW 7th Ave in Allapattah, Miami.">
+  <meta name="theme-color" content="#070203">
+  <meta property="og:title" content="Events · Las Rosas Miami">
+  <meta property="og:image" content="assets/img/share.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Las Rosas home">
+      <img src="assets/img/rose-neon.svg" alt="" width="38" height="38">
+      <span>Las Rosas</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="events.html" aria-current="page">Events</a>
+      <a href="hours.html">Hours</a>
+      <a href="https://www.instagram.com/lasrosasmiami/" target="_blank" rel="noopener">Instagram</a>
+      <span class="open-pill" data-open-status><i></i><span data-open-text>Hours</span></span>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="events.html" aria-current="page">Events</a>
+    <a href="hours.html">Hours</a>
+    <div class="mm-foot">
+      <span class="open-pill" data-open-status><i></i><span data-open-text>Hours</span></span>
+      <span class="kicker">2898 NW 7th Ave · Allapattah</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-head scanlines">
+      <div class="page-head__bg" aria-hidden="true">
+        <video data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/band-wide.webp">
+          <source src="assets/media/band-loop.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wrap">
+        <span class="kicker"><b>●</b> Live · DJs · Specials</span>
+        <h1 class="neon-text flicker">Events</h1>
+        <p class="lede">Punk, indie, garage, darkwave, disco and whatever the scene dreams up next. Doors, prices and lineups below.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(40px,6vw,80px)">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter events">
+          <button class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="live" aria-pressed="false">Live</button>
+          <button class="chip" data-filter="dj" aria-pressed="false">DJ nights</button>
+          <button class="chip" data-filter="special" aria-pressed="false">Specials</button>
+          <button class="chip" data-filter="bar" aria-pressed="false">Bar nights</button>
+        </div>
+        <div data-events="upcoming" data-group></div>
+      </div>
+    </section>
+
+    <section class="section torn" style="background:var(--ink-2)">
+      <div class="wrap">
+        <div class="book reveal">
+          <img class="rose-bg" src="assets/img/rose-neon.svg" alt="" aria-hidden="true">
+          <div>
+            <span class="kicker"><b>●</b> Play here · throw a party</span>
+            <h2 class="display" style="margin-top:16px">Book<br><span class="neon-text">the room.</span></h2>
+            <p class="lede" style="margin-top:22px;max-width:520px">Bands, promoters, DJs and private parties: send dates, a link and what you have in mind.</p>
+          </div>
+          <a class="btn btn--solid" href="mailto:nayra@lasrosasmiami.com?subject=Booking%20inquiry">nayra@lasrosasmiami.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="archive">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker"><b>●</b> Already happened</span>
+            <h2 class="display">From the<br>archive</h2>
+          </div>
+        </div>
+        <div class="stubs stubs--grid" data-events="past" data-limit="6"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot__big">
+        <img src="assets/img/rose-neon.svg" alt="" class="flicker">
+        <p>Las Rosas</p>
+      </div>
+      <div class="foot__cols">
+        <div><h4>Find us</h4>2898 NW 7th Ave<br>Miami, FL 33127<br>Allapattah</div>
+        <div><h4>Hours</h4>Wed – Sat<br>6 PM – 3 AM<br><a href="hours.html">All hours →</a></div>
+        <div><h4>Go</h4><a href="index.html">Home</a><br><a href="hours.html">Hours &amp; directions</a><br><a href="https://www.instagram.com/lasrosasmiami/" target="_blank" rel="noopener">Instagram</a></div>
+        <div><h4>Booking</h4><a href="mailto:nayra@lasrosasmiami.com">nayra@lasrosasmiami.com</a></div>
+      </div>
+      <div class="foot__legal">
+        <span>© <span data-year>2026</span> Las Rosas Miami</span>
+        <span>Concept · sample lineup</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
