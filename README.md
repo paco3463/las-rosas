@@ -34,7 +34,7 @@ Everything the pages show (hours, events, address, booking email) lives in `asse
 
 ## Photos and video
 
-The live photos and the three loops in `assets/media/` are frames and clips from show footage shot at Las Rosas in August 2025.
+The live photos and the video loops in `assets/media/` come from show footage shot at Las Rosas. The home page's stage video plays a landscape camcorder clip on wide screens (`stage-wide.mp4`) and a vertical 4K clip on phones (`stage-tall.mp4`).
 
 ## Run it locally
 

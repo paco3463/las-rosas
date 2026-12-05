@@ -154,6 +154,9 @@
     addEventListener("scroll", onScroll, { passive: true }); onScroll();
   }
 
+  /* ---------- phones get the tall video, so give them its still too ---------- */
+  if (matchMedia("(max-aspect-ratio: 4/5)").matches) $$("video[data-poster-tall]").forEach((v) => (v.poster = v.dataset.posterTall));
+
   /* ---------- reveals + videos only play when seen ---------- */
   const io = new IntersectionObserver((entries) => entries.forEach((en) => {
     if (en.target.tagName === "VIDEO") { en.isIntersecting ? en.target.play().catch(() => {}) : en.target.pause(); return; }

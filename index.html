@@ -115,7 +115,7 @@
         <div class="section-head reveal">
           <div>
             <span class="kicker"><b>●</b> On deck</span>
-            <h2 class="display">This week<br>at <span class="red">the rose</span></h2>
+            <h2 class="display">This week<br>at <span class="red">Las Rosas</span></h2>
           </div>
           <a class="btn" href="events.html">Full calendar
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
@@ -125,25 +125,21 @@
     </section>
 
     <!-- ================= THE ROOM ================= -->
-    <section class="section room torn" id="the-room">
-      <div class="wrap room__grid">
-        <figure class="polaroid reveal">
-          <span class="tape" aria-hidden="true"></span>
-          <video data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/stage-neon.webp" aria-label="The back stage under the neon rose">
-            <source src="assets/media/stage-loop.mp4" type="video/mp4">
-          </video>
-          <figcaption>Back room · under the rose</figcaption>
-        </figure>
+    <section class="room" id="the-room">
+      <video class="room__video" data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/stage-wide.webp" data-poster-tall="assets/img/live/stage-tall.webp" aria-label="A band on the Las Rosas stage under the neon rose, the crowd in front">
+        <source src="assets/media/stage-tall.mp4" type="video/mp4" media="(max-aspect-ratio: 4/5)">
+        <source src="assets/media/stage-wide.mp4" type="video/mp4">
+      </video>
+      <div class="room__shade" aria-hidden="true"></div>
+      <div class="wrap room__copy">
         <div class="reveal">
           <span class="kicker"><b>●</b> The room</span>
           <h2 class="display">A dive bar<br>with a stage<br><span class="neon-text">in the back.</span></h2>
-          <p class="lede" style="margin-top:28px">Las Rosas opened in 2016 as a one-room dive on NW 7th Ave and grew into one of Miami's rooms for live music: a stage under the neon rose, a sound system that hits, a pool table, a jukebox that takes any request and a back patio that stays up late.</p>
+        </div>
+        <div class="reveal">
+          <p class="lede">Las Rosas opened in 2016 as a one-room dive on NW 7th Ave and grew into one of Miami's rooms for live music: a stage under the neon rose, a sound system that hits, a pool table, a jukebox that takes any request and a back patio that stays up late.</p>
           <p class="lede">It went dark in 2022. In August 2025 the lights came back on.</p>
-          <div class="facts">
-            <div><b>2016</b><span>First night</span></div>
-            <div><b>2022</b><span>Lights out</span></div>
-            <div><b>2025</b><span>Back from the dead</span></div>
-          </div>
+          <p class="room__line neon-text flicker">The rose never left.</p>
         </div>
       </div>
     </section>
