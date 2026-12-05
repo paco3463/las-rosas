@@ -189,7 +189,7 @@ p { margin: 0 0 1em; }
 /* the hero that lands when the rose falls away */
 .hero {
   position: absolute; inset: 0; z-index: 4;
-  display: grid; grid-template-columns: 1fr minmax(0, 34vw) 1fr; align-items: center;
+  display: grid; grid-template-columns: 1fr minmax(0, 38vw) 1fr; align-items: center;
   padding: var(--header-h) var(--pad) 0;
   opacity: 0; pointer-events: none;
 }
