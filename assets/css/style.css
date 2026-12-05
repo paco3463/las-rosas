@@ -163,7 +163,8 @@ p { margin: 0 0 1em; }
 }
 .intro__copy .display { font-size: clamp(56px, 9vw, 150px); }
 .copy-a { left: var(--pad); bottom: 14vh; }
-.copy-b { left: var(--pad); top: 50%; translate: 0 -50%; max-width: 30vw; }
+.copy-b { left: var(--pad); top: 50%; translate: 0 -50%; max-width: 38vw; }
+.intro__copy.copy-b .display { font-size: clamp(52px, 7vw, 120px); }
 .copy-c { right: var(--pad); top: 50%; translate: 0 -50%; text-align: right; max-width: 34vw; }
 .copy-d { left: 50%; bottom: 9vh; translate: -50% 0; text-align: center; white-space: nowrap; }
 .intro__copy .kicker { display: block; margin-bottom: 14px; }
@@ -189,15 +190,14 @@ p { margin: 0 0 1em; }
 /* the hero that lands when the rose falls away */
 .hero {
   position: absolute; inset: 0; z-index: 4;
-  display: grid; grid-template-columns: 1fr minmax(0, 38vw) 1fr; align-items: center;
-  padding: var(--header-h) var(--pad) 0;
+  display: grid; grid-template-columns: 1fr; align-content: center; justify-items: center;
+  padding: var(--header-h) var(--pad) 16vh;
   opacity: 0; pointer-events: none;
 }
 .hero.is-live { pointer-events: auto; }
 .hero__spacer { display: none; }
-.hero__word { font: 400 clamp(72px, 10vw, 210px)/.82 var(--display); color: var(--blood); text-transform: uppercase; margin: 0; letter-spacing: .01em; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
-.hero__word--l { justify-self: end; padding-right: 2vw; }
-.hero__word--r { justify-self: start; padding-left: 2vw; }
+.hero__word { font: 400 clamp(110px, min(19vw, 36vh), 380px)/.8 var(--display); color: var(--blood); text-transform: uppercase; margin: 0; letter-spacing: .01em; text-align: center; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+.hero__gap { display: none; }
 .hero__meta {
   position: absolute; left: 0; right: 0; bottom: clamp(28px, 7vh, 72px);
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 18px;
@@ -388,7 +388,7 @@ p { margin: 0 0 1em; }
   /* portrait: the mobile camera framing */
   .intro { height: 470vh; }
   .hero { grid-template-columns: 1fr; grid-template-rows: 1fr auto auto; align-items: end; justify-items: center; padding: var(--header-h) var(--pad) 0; row-gap: 0; }
-  .hero__word { font-size: clamp(76px, 26vw, 190px); }
+  .hero__word { font-size: clamp(76px, 26vw, 190px); line-height: .82; }
   .hero__word--l, .hero__word--r { justify-self: center; padding: 0; }
   .hero__word--l { grid-row: 2; }
   .hero__word--r { grid-row: 3; }
