@@ -18,4 +18,7 @@
 
 ## Optional
 
+- [Accessibility](https://lasrosasmiami.com/accessibility.html): how the site follows WCAG 2.1 AA and how to ask for help
+- [Privacy](https://lasrosasmiami.com/privacy.html): what the site collects (band submissions only, no tracking)
+- [Terms of Use](https://lasrosasmiami.com/terms.html)
 - [Sitemap](https://lasrosasmiami.com/sitemap.xml)

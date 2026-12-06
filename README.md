@@ -4,7 +4,7 @@ A homepage concept for **Las Rosas**, the Allapattah dive bar and live-music roo
 
 The home page opens on a 3D rose built in Blender. As you scroll, the petals fly in from outside the frame and assemble into a rose that slowly spins. Behind it, the Las Rosas neon rose (traced from their logo) flickers on against a brick wall framed in red neon. Then the rose drops straight down out of frame, focus racks to the sign, and the homepage lands on top of it.
 
-Pages: **Home** (`index.html`), **Events** (`events.html`), **Play here** (`play.html`, the band and DJ submission form) and **Hours** (`hours.html`).
+Pages: **Home** (`index.html`), **Events** (`events.html`), **Play here** (`play.html`, the band and DJ submission form) and **Hours** (`hours.html`). The footer links to **Terms of Use** (`terms.html`), **Privacy** (`privacy.html`) and **Accessibility** (`accessibility.html`, the ADA statement).
 
 ## How the scroll rose works
 
@@ -40,6 +40,15 @@ Where submissions go is set in `assets/js/data.js` under `submissions`:
 
 - **`endpoint` empty (how it ships):** the form opens the visitor's email app with a message to `email` (the booking address) already written, subject "Band submission: <act> (<genre>)". In case no email app opens, the page shows the same text with a copy button.
 - **`endpoint` set:** the form posts straight to a form service and shows "Sent." No email app needed. Any service that takes a normal form post works, for example Formspree (`https://formspree.io/f/<id>`), Basin, or a Google Apps Script web app that adds each submission to a Google Sheet. If the service fails, the form falls back to the email.
+
+## Terms, privacy and accessibility
+
+The three legal pages are plain-English drafts written for this site, dated December 6, 2026. Before launch:
+
+- Have the bar's lawyer read them, and add the business's legal name if they want it on the pages.
+- Swap nayra@lasrosasmiami.com for a general inbox if the bar has one (it's the contact on all three).
+- Keep the privacy page true: it says the site has no analytics, ad cookies or tracking pixels. If any get added, update the page the same day.
+- The accessibility page aims at WCAG 2.1 AA. A statement doesn't protect a site on its own: the site has to work. Re-check contrast, alt text, keyboard use and form labels whenever pages change.
 
 ## Search and AI crawlers
 
