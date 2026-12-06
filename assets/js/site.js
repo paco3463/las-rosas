@@ -155,7 +155,7 @@
   }
 
   /* ---------- phones get the tall video, so give them its still too ---------- */
-  if (matchMedia("(max-aspect-ratio: 4/5)").matches) $$("video[data-poster-tall]").forEach((v) => (v.poster = v.dataset.posterTall));
+  if (matchMedia("(max-aspect-ratio: 4/5), (max-width: 900px)").matches) $$("video[data-poster-tall]").forEach((v) => (v.poster = v.dataset.posterTall));
 
   /* ---------- reveals + videos only play when seen ---------- */
   const io = new IntersectionObserver((entries) => entries.forEach((en) => {

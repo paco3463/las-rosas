@@ -60,7 +60,7 @@ The three legal pages are plain-English drafts written for this site, dated Dece
 
 ## Photos and video
 
-The live photos and the video loops in `assets/media/` come from show footage shot at Las Rosas. The home page's stage video plays a landscape camcorder clip on wide screens (`stage-wide.mp4`) and a vertical 4K clip on phones (`stage-tall.mp4`).
+The live photos and the video loops in `assets/media/` come from show footage shot at Las Rosas. The home page's room section plays a 3:4 phone clip from a show (`room-clip.mp4`, 10 s cut from the band's footage): full screen on phones, and on wide screens sharp in a panel on the right with a blurred copy behind (`room-blur.mp4`), because the source is only 640 px wide. The "Loud in here" strip opens with a live clip (`live-room.mp4`), then the photos. The Play here header still uses `stage-wide.mp4` / `stage-tall.mp4`.
 
 ## Run it locally
 

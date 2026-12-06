@@ -132,9 +132,11 @@
 
     <!-- ================= THE ROOM ================= -->
     <section class="room" id="the-room">
-      <video class="room__video" data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/stage-wide.webp" data-poster-tall="assets/img/live/stage-tall.webp" aria-label="A band on the Las Rosas stage under the neon rose, the crowd in front">
-        <source src="assets/media/stage-tall.mp4" type="video/mp4" media="(max-aspect-ratio: 4/5)">
-        <source src="assets/media/stage-wide.mp4" type="video/mp4">
+      <!-- phones and narrow screens: the clip fills the section. Wide screens: a blurred copy moves behind,
+           and the clip plays sharp in the panel on the right (it's a 3:4 phone video). -->
+      <video class="room__video" data-autoplay muted loop playsinline preload="metadata" poster="assets/img/live/room-blur.webp" data-poster-tall="assets/img/live/room-clip.webp" aria-label="A band on the Las Rosas stage, the singer out front and the crowd with their hands up">
+        <source src="assets/media/room-clip.mp4" type="video/mp4" media="(max-aspect-ratio: 4/5), (max-width: 900px)">
+        <source src="assets/media/room-blur.mp4" type="video/mp4">
       </video>
       <div class="room__shade" aria-hidden="true"></div>
       <div class="wrap room__copy">
@@ -147,6 +149,11 @@
           <p class="lede">It went dark in 2022. In August 2025 the lights came back on.</p>
           <p class="room__line neon-text flicker">The rose never left.</p>
         </div>
+        <figure class="room__panel reveal" aria-hidden="true">
+          <video data-autoplay muted loop playsinline preload="none" poster="assets/img/live/room-clip.webp">
+            <source src="assets/media/room-clip.mp4" type="video/mp4">
+          </video>
+        </figure>
       </div>
     </section>
 
@@ -161,11 +168,12 @@
           <p class="kicker" style="max-width:300px;text-align:right">Swipe · tap to see it in color</p>
         </div>
       </div>
-      <div class="strip reveal" tabindex="0" aria-label="Photos from shows at Las Rosas">
+      <div class="strip reveal" tabindex="0" aria-label="Video and photos from shows at Las Rosas">
+        <figure><video data-autoplay muted loop playsinline preload="none" poster="assets/img/live/live-room.webp" aria-label="A band on the Las Rosas stage, then the crowd dancing under the mirror balls and the neon rose"><source src="assets/media/live-room.mp4" type="video/mp4"></video><figcaption>Live room</figcaption></figure>
         <figure><img loading="lazy" src="assets/img/live/stage-neon-sm.webp" srcset="assets/img/live/stage-neon-sm.webp 540w, assets/img/live/stage-neon.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Empty stage lit red under the neon rose sign"><figcaption>Stage</figcaption></figure>
-        <figure><img loading="lazy" src="assets/img/live/rose-riff-sm.webp" srcset="assets/img/live/rose-riff-sm.webp 540w, assets/img/live/rose-riff.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Guitarist playing in front of the neon rose"><figcaption>Riff</figcaption></figure>
-        <figure><img loading="lazy" src="assets/img/live/drums-violet-sm.webp" srcset="assets/img/live/drums-violet-sm.webp 540w, assets/img/live/drums-violet.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Drummer under violet light beside the neon rose"><figcaption>Kit</figcaption></figure>
-        <figure><img loading="lazy" src="assets/img/live/disco-sm.webp" srcset="assets/img/live/disco-sm.webp 540w, assets/img/live/disco.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Crowd under a red mirror ball"><figcaption>Floor</figcaption></figure>
+        <figure><img loading="lazy" src="assets/img/live/rose-riff-sm.webp" srcset="assets/img/live/rose-riff-sm.webp 540w, assets/img/live/rose-riff.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Guitarist playing in front of the neon rose"><figcaption>Front row</figcaption></figure>
+        <figure><img loading="lazy" src="assets/img/live/drums-violet-sm.webp" srcset="assets/img/live/drums-violet-sm.webp 540w, assets/img/live/drums-violet.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Drummer under violet light beside the neon rose"><figcaption>Sound</figcaption></figure>
+        <figure><img loading="lazy" src="assets/img/live/disco-sm.webp" srcset="assets/img/live/disco-sm.webp 540w, assets/img/live/disco.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Crowd under a red mirror ball"><figcaption>Dance floor</figcaption></figure>
         <figure><img loading="lazy" src="assets/img/live/neon-spot-sm.webp" srcset="assets/img/live/neon-spot-sm.webp 540w, assets/img/live/neon-spot.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="The neon rose sign in a white spotlight"><figcaption>The rose</figcaption></figure>
         <figure><img loading="lazy" src="assets/img/live/band-wide-sm.webp" srcset="assets/img/live/band-wide-sm.webp 540w, assets/img/live/band-wide.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Full band on stage in red light"><figcaption>Set</figcaption></figure>
         <figure><img loading="lazy" src="assets/img/live/smoke-solo-sm.webp" srcset="assets/img/live/smoke-solo-sm.webp 540w, assets/img/live/smoke-solo.webp 1080w" sizes="(max-width:700px) 60vw, 340px" alt="Solo guitarist in stage haze"><figcaption>Haze</figcaption></figure>
